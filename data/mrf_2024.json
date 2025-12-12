@@ -1,0 +1,109 @@
+{
+    "company": {
+        "name": "MRF Ltd",
+        "symbol": "MRF",
+        "industry": "Tyres and Rubber",
+        "exchange": "NSE",
+        "foundedYear": 1946,
+        "headquarters": "Chennai, India",
+        "website": "https://www.mrftyres.com",
+        "stocks": [
+            {
+                "month": "Feb-2024",
+                "open": 133500,
+                "high": 138000,
+                "low": 132500,
+                "close": 137200,
+                "volume": 1100
+            },
+            {
+                "month": "Mar-2024",
+                "open": 137200,
+                "high": 139500,
+                "low": 136000,
+                "close": 138000,
+                "volume": 1500
+            },
+            {
+                "month": "Apr-2024",
+                "open": 138000,
+                "high": 141000,
+                "low": 137000,
+                "close": 140200,
+                "volume": 1250
+            },
+            {
+                "month": "May-2024",
+                "open": 140200,
+                "high": 142800,
+                "low": 139500,
+                "close": 141900,
+                "volume": 1180
+            },
+            {
+                "month": "Jun-2024",
+                "open": 141900,
+                "high": 145000,
+                "low": 141200,
+                "close": 143800,
+                "volume": 1300
+            },
+            {
+                "month": "Jul-2024",
+                "open": 143800,
+                "high": 147000,
+                "low": 142900,
+                "close": 146500,
+                "volume": 1600
+            },
+            {
+                "month": "Aug-2024",
+                "open": 146500,
+                "high": 150000,
+                "low": 145000,
+                "close": 148800,
+                "volume": 1750
+            },
+            {
+                "month": "Sep-2024",
+                "open": 148800,
+                "high": 151200,
+                "low": 147500,
+                "close": 149900,
+                "volume": 1400
+            },
+            {
+                "month": "Oct-2024",
+                "open": 149900,
+                "high": 153500,
+                "low": 149000,
+                "close": 152700,
+                "volume": 1500
+            },
+            {
+                "month": "Nov-2024",
+                "open": 152700,
+                "high": 156000,
+                "low": 152000,
+                "close": 155200,
+                "volume": 1650
+            },
+            {
+                "month": "Dec-2024",
+                "open": 155200,
+                "high": 158000,
+                "low": 154000,
+                "close": 157400,
+                "volume": 1780
+            },
+            {
+                "month": "Jan-2024",
+                "open": 10000,
+                "high": 1000,
+                "low": 10000,
+                "close": 10000,
+                "volume": 10000
+            }
+        ]
+    }
+}
